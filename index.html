@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Maju Jaya Abadi</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; }
+        header { background: #004080; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .hero { background: url('https://picsum.photos/1600/600?business') center/cover no-repeat; color: white; text-align: center; padding: 100px 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .section { padding: 50px 20px; max-width: 1100px; margin: auto; }
+        .services { display: flex; gap: 20px; flex-wrap: wrap; }
+        .service { flex: 1; min-width: 250px; background: #f4f4f4; padding: 20px; border-radius: 8px; text-align: center; }
+        .testimonials { background: #f9f9f9; padding: 50px 20px; }
+        .testimonial { max-width: 600px; margin: auto; font-style: italic; }
+        footer { background: #222; color: white; text-align: center; padding: 20px; }
+        form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        form button { background: #004080; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        form button:hover { background: #003060; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>PT Maju Jaya Abadi</h2>
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#services">Layanan</a>
+            <a href="#testimonials">Testimoni</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Solusi Bisnis Terbaik untuk Anda</h1>
+        <p>Kami membantu perusahaan Anda tumbuh dan berkembang dengan strategi modern.</p>
+    </section>
+
+    <section class="section" id="services">
+        <h2>Layanan Kami</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Konsultasi Bisnis</h3>
+                <p>Memberikan arahan strategis untuk meningkatkan performa perusahaan Anda.</p>
+            </div>
+            <div class="service">
+                <h3>Pengembangan Website</h3>
+                <p>Membuat website profesional yang menarik dan responsif.</p>
+            </div>
+            <div class="service">
+                <h3>Digital Marketing</h3>
+                <p>Meningkatkan visibilitas bisnis Anda di dunia digital.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <h2 style="text-align:center;">Apa Kata Klien Kami</h2>
+        <div class="testimonial">
+            <p>"PT Maju Jaya Abadi telah membantu bisnis kami berkembang pesat. Timnya profesional dan responsif!"</p>
+            <strong>- Andi, CEO StartupTech</strong>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Hubungi Kami</h2>
+        <form>
+            <input type="text" placeholder="Nama Anda" required>
+            <input type="email"
